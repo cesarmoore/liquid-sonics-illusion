@@ -62,3 +62,4 @@ Adopt the habit of setting band decay before anything else. Leave the default mo
 Liquid Sonics Illusion is a product of Liquid Sonics. Plugin names and trademarks belong to their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:50d7a87af5 -->
+
